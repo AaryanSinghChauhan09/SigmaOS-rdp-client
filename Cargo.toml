@@ -3,7 +3,7 @@ name = "SigmaOS-rdp-client"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS rdp-client component - cloud"
+description = "SigmaOS rdp-client component - backend dispatch"
 
 [lib]
 name = "rdp_client"
