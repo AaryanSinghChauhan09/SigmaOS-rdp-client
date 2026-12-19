@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdp-client-maintenance
-description: Maintain SigmaOS-rdp-client (system): RDP Client
+description: "Maintain SigmaOS-rdp-client (system): RDP Client"
 ---
 
 # SigmaOS-rdp-client Maintenance & Parity Skill
