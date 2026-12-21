@@ -3,7 +3,7 @@ name = "SigmaOS-rdp-client"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "RDP Client"
+description = "RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM"
 upstream = []
 
 [contract]
