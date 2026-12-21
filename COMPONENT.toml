@@ -7,7 +7,7 @@ description = "RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-rdp-client"]
 depends_on = []
 
 [maturity]
