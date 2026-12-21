@@ -4,7 +4,7 @@ RDP Client
 
 ## Overview
 
-`SigmaOS-rdp-client` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rdp-client` — RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
