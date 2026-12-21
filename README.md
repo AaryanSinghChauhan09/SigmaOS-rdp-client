@@ -1,6 +1,6 @@
 # SigmaOS-rdp-client
 
-- **Description:** RDP Client
+- **Description:** RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~821 non-empty LOC
 - **Tests:** `tests/` present
