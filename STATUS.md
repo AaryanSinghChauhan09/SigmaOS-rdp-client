@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** RDP Client
+- **Description:** RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rdp-client` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
