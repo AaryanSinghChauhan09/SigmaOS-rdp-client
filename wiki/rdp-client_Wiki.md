@@ -4,7 +4,7 @@ RDP Client
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-rdp-client`
 - **Maturity:** Implemented
 - **Language:** rust
 
