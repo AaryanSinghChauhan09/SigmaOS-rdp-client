@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
